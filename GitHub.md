@@ -166,3 +166,54 @@ Your framework may allow you to pass in passwords as environment variables to yo
 You can put passwords in a config file, then set a .gitignore file in your repository to exclude your config files from commits.
 
 Whichever method you use, speak to a colleague who has done something similar, who can advise on the best way to do this.
+
+## Other things you can do
+
+### Amend the previous commit
+
+To overwrite the previous commit without making further changes:
+
+```bash
+git commit --amend --no-edit
+```
+
+To overwrite the previous commit and change the message:
+
+```bash
+git commit --amend -m "This is the new commit message"
+```
+
+### Force push
+
+If you have pushed too much in one go and want to revert some changes, Git will not let you push the reverted changes automatically and will return an error such as "Updates were rejected because the tip of your current branch is behind its remote counterpart."
+
+If this happens and you still want to revert the changes, you need to force push as follows:
+
+```bash
+git push --force -u origin your-branch-name
+# or
+git push -f -u origin your-branch-name
+```
+
+### Stage only some of your changes
+
+If you have made some changes but wish to split them across multiple commits, then you can select each change and decide whether to stage it individually for your next commit. Do this by:
+
+```bash
+git add --patch
+# or
+git add -p
+```
+
+You will then be prompted whether to stage each change or not as follows:
+
+```bash
+(1/1) Stage this hunk [y,n,q,a,d,e,?]? ?
+y - stage this hunk
+n - do not stage this hunk
+q - quit; do not stage this hunk or any of the remaining ones
+a - stage this hunk and all later hunks in the file
+d - do not stage this hunk or any of the later hunks in the file
+e - manually edit the current hunk
+? - print help
+```
