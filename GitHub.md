@@ -17,10 +17,10 @@ You will need:
 
 * An off-network Mac or PC
 * On a Mac, it's worth installing [Homebrew](https://brew.sh/) first, to make it easier to install lots of other things.
-* A [GitHub](https://github.com/) account that meets [Defra account requirements](https://github.com/DEFRA/dst-guides/tree/master/github)
+* A [GitHub](https://github.com/) account
 * Access to push to your repository - contact an existing member of the team.
 * A command line tool such as Terminal on Mac (built in) or [git bash](https://gitforwindows.org/) on Windows
-* A text editor such as [Atom](https://atom.io/)
+* A text editor such as [Visual Studio Code](https://code.visualstudio.com/)
 * A means to upload to GitHub. You can use the command line directly, or an app such as [GitHub Desktop](https://desktop.github.com/).
 
 Once you have these, then:
@@ -28,7 +28,7 @@ Once you have these, then:
 * [Install and set up Git on your machine](https://www.atlassian.com/git/tutorials/install-git). Alternatively, there are some useful [Mac-specific setup instructions from Alan Cruikshanks](https://github.com/Cruikshanks/mac-setup/blob/main/git.md).
 * Navigate to the root folder in your command line with `cd ~`
 * Create and navigate to a projects folder: `mkdir projects` and `cd projects`
-* Copy the latest code from the repository you're working with. For example, `git clone https://github.com/DEFRA/qa-test.git`
+* Copy the latest code from the repository you're working with. For example, `git clone https://github.com/andrewhick/qa-test.git`
 * Navigate to the repository folder: `cd qa-test`
 
 You should now be ready to start work on a repository.
@@ -42,7 +42,7 @@ You should now be ready to start work on a repository.
 
 ## Updating your code through GitHub
 
-This guidance is based on the [software development standards for pull requests](https://github.com/DEFRA/software-development-standards/blob/master/processes/pull_requests.md), tailored to a QA audience.
+This guidance is based on the [Defra's software development standards for pull requests](https://github.com/DEFRA/software-development-standards/blob/master/processes/pull_requests.md), tailored to a QA audience.
 
 These are the most common steps for updating a test repository, using the command prompt. The examples assume that you're working on a branch called `feature/add-accessibility-page` in the `qa-test` repository, which is in your local `projects` folder.
 
