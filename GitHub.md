@@ -217,3 +217,16 @@ d - do not stage this hunk or any of the later hunks in the file
 e - manually edit the current hunk
 ? - print help
 ```
+
+### Co-author a commit
+
+To add an author to a commit, add their publicly-shareable email address to the commit message separated by two empty lines like this:
+
+```
+git commit -am "Your commit message
+
+
+Co-authored-by: co.author@example.com>"
+```
+
+[More information on co-authoring](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)
