@@ -230,3 +230,7 @@ Co-authored-by: co.author@example.com>"
 ```
 
 [More information on co-authoring](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)
+
+### View recent commit log
+
+Type `git log -x` where x is the number of previous commits you want to view
