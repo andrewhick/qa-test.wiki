@@ -26,6 +26,7 @@ You will need:
 Once you have these, then:
 
 * [Install and set up Git on your machine](https://www.atlassian.com/git/tutorials/install-git). Alternatively, there are some useful [Mac-specific setup instructions from Alan Cruikshanks](https://github.com/Cruikshanks/mac-setup/blob/main/git.md).
+* Certain actions, such as pushing code to GitHub, will prompt you to log in. If this is your first time doing so, you'll need to set up a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) or use an alternative method of logging in. When prompted for a password, use the token you have generated instead.
 * Navigate to the root folder in your command line with `cd ~`
 * Create and navigate to a projects folder: `mkdir projects` and `cd projects`
 * Copy the latest code from the repository you're working with. For example, `git clone https://github.com/andrewhick/qa-test.git`
