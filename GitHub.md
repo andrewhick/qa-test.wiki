@@ -168,6 +168,17 @@ You can put passwords in a config file, then set a .gitignore file in your repos
 
 Whichever method you use, speak to a colleague who has done something similar, who can advise on the best way to do this.
 
+### Ensure you can run Code from the shell (Terminal)
+
+When carrying out certain commands, like rebase, you may get an error as follows:
+
+```
+hint: Waiting for your editor to close the file... code --wait --disable-extensions: code: command not found
+error: There was a problem with the editor 'code --wait --disable-extensions'.
+```
+
+To fix this for the Code editor, follow the "[launching from the command line](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line)" steps.
+
 ## Other things you can do
 
 ### Amend the previous commit
@@ -223,7 +234,7 @@ e - manually edit the current hunk
 
 To add an author to a commit, add their publicly-shareable email address to the commit message separated by two empty lines like this:
 
-```
+```bash
 git commit -am "Your commit message
 
 
@@ -235,3 +246,15 @@ Co-authored-by: co.author@example.com>"
 ### View recent commit log
 
 Type `git log -x` where x is the number of previous commits you want to view
+
+### Remove commits from a pull request
+
+If you have started from the wrong base, your pull request commit history may end up with incorrect commits from other work you have been doing. It is possible to [remove commits from a pull request](https://stackoverflow.com/questions/36168839/how-to-remove-commits-from-a-pull-request) with:
+
+```bash
+git checkout my-pull-request-branch
+git rebase -i HEAD~n // where n is the number of last commits you want to include in interactive rebase.
+// In your code editor, replace pick with drop for commits you want to discard.
+// Save and exit.
+git push --force-with-lease
+```
